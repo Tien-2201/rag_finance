@@ -1,0 +1,12 @@
+.venv/
+.venv310/
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+data/*
+!data/.gitkeep
+chroma_db/
+work/
+*.log
+.streamlit/secrets.toml
